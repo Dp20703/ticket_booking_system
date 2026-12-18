@@ -1,13 +1,57 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>frontend</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>TicketHub | Event Ticket Booking</title>
+  <meta name="description"
+    content="Browse upcoming events, book tickets and complete a simulated payment with TicketHub, a demo event ticket booking and payment management system." />
+  <meta name="keywords"
+    content="event tickets, ticket booking, event booking, payment simulation, React, Node.js, MongoDB" />
+  <meta name="author" content="Darshan" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Theme -->
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#f8fafc" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#020617" media="(prefers-color-scheme: dark)" />
+
+  <!-- Icons -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" href="/favicon.svg" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="TicketHub" />
+  <meta property="og:title" content="TicketHub | Event Ticket Booking" />
+  <meta property="og:description" content="Browse upcoming events, book tickets and complete a simulated payment." />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="TicketHub | Event Ticket Booking" />
+  <meta name="twitter:description" content="Browse upcoming events, book tickets and complete a simulated payment." />
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        var dark =
+          saved === "dark" ||
+          (saved !== "light" &&
+            window.matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.classList.toggle("dark", dark);
+        document.documentElement.style.colorScheme = dark ? "dark" : "light";
+      } catch (e) { }
+    })();
+  </script>
+</head>
+
+<body>
+  <noscript>Please enable JavaScript to use TicketHub.</noscript>
+  <div id="root"></div>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+
 </html>
