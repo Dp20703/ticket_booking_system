@@ -23,7 +23,9 @@ export default function BookEventPage() {
   const loadEvent = async (eventId: string) => {
     const data = await fetchEvent(eventId);
     setEvent(data);
-    setQuantity((q) => Math.min(Math.max(q, 1), Math.max(data.seatsAvailable, 1)));
+    setQuantity((q) =>
+      Math.min(Math.max(q, 1), Math.max(data.seatsAvailable, 1)),
+    );
   };
 
   useEffect(() => {
@@ -67,7 +69,10 @@ export default function BookEventPage() {
     return (
       <div className="space-y-4">
         <Alert type="error">{error || "Event not found"}</Alert>
-        <Link to="/" className="text-indigo-600 hover:underline dark:text-indigo-400">
+        <Link
+          to="/"
+          className="text-indigo-600 hover:underline dark:text-indigo-400"
+        >
           Back to events
         </Link>
       </div>
@@ -89,13 +94,17 @@ export default function BookEventPage() {
         <h1 className="text-xl font-bold text-slate-900 dark:text-slate-100 sm:text-2xl">
           {event.name}
         </h1>
-        <p className="text-sm text-slate-500 dark:text-slate-400">{event.venue}</p>
+        <p className="text-sm text-slate-500 dark:text-slate-400">
+          {event.venue}
+        </p>
         <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
           {formatDate(event.dateTime)}
         </p>
 
         <div className="mt-5 flex justify-between text-sm">
-          <span className="text-slate-500 dark:text-slate-400">Ticket price</span>
+          <span className="text-slate-500 dark:text-slate-400">
+            Ticket price
+          </span>
           <span className="font-medium">{formatCurrency(event.price)}</span>
         </div>
         <div className="mt-2 flex justify-between text-sm">

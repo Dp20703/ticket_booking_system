@@ -30,6 +30,7 @@ export default function EventsPage() {
       <h1 className="text-2xl font-bold text-slate-900 dark:text-slate-100 sm:text-3xl">
         Upcoming Events
       </h1>
+
       <p className="mb-6 text-slate-500 dark:text-slate-400">
         Pick an event and book your tickets.
       </p>
