@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+*.tsbuildinfo
+
+# Environment files (real credentials stay local)
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Coverage and cache
+coverage/
+.cache/
+.vite/
+backend/node_modules/.bin/acorn.cmd
